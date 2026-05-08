@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+}
+#main{ 
+    position: relative;
+    height: 95%;
+    width: 95%;
+    display: flex;
+  
+    border-radius: 50px;
+}
+#one{
+    position: absolute;
+    border-top-left-radius: 50px;
+    border-bottom-left-radius: 50px;
+    left: 0;
+    height: 100%;
+    width: 60%;;
+    background-color: #FCC60C;
+}
+#two{
+    height: 100%;
+    width: 100%;
+    border-radius: 50px;
+    background-color: #FBE8B5;
+    position: absolute;
+    z-index:-1;
+    right:0;
+}
+#image{
+    position:absolute;
+    left :50%;
+    top:26%;
+    height: 350px;
+    width: 350px;
+}
+#pokeball{
+    position:absolute;
+    left:5%;
+    bottom:-1%;
+    height: 150px;
+    width: 190px;
+}
+#sidebar{
+    position:absolute;
+    right:20px;
+    top : 20px;
+    height:50px;
+    width:50px;
+}
+#logo{
+    position:absolute;
+    left:20px;
+    top : 20px;
+    height:90px;
+    width:200px;
+    z-index: 1;
+}
+#data{
+    display: flex;
+    flex-direction: column;
+    width:30%;
+    height:50%;
+    left: 40px;
+    top:170px;
+    z-index:1;
+    position:absolute;
+}
+#type{
+    text-decoration: line-through;
+}
+h1{
+    letter-spacing: 2px;
+    font-size: 90px;
+    
+  font-family: 'Barlow', sans-serif;
+  font-weight: 900;
+
+}
+#we{
+ 
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+
+}
+#desc{
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+   
+
+}
+#date{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+}
+#day{
+    background-color: black;
+    height:3px;
+    width:36px;
+}
+#month{
+    margin-left: 10px;
+}
+.dot{
+    height: 10px;
+    width:10px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-color: transparent;
+}
+.active{
+    height: 10px;
+    width:10px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-color: black;
+
+}
+.dots{
+    display: flex;
+    position: absolute;
+    flex-direction: column;
+    right:20px;
+    top:50%;
+    gap: 10px;
+    
+    
+}
